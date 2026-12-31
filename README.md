@@ -1,46 +1,41 @@
 # Hi, I'm Santiago Fort
 
-**Junior Software Developer | C# · .NET · SQL · JavaScript · React**
+**Junior Developer | C# · .NET · SQL · JavaScript · React**
 
-I'm a Programming Analyst student at Universidad ORT Uruguay, based in Montevideo. I'm building practical software that solves real business problems, with a focus on backend development, relational databases and full-stack web applications.
+I'm studying Programming Analysis at ORT Uruguay in Montevideo. I enjoy building web applications, especially when they solve a real problem. I'm currently looking for my first full-time software development opportunity.
 
-I'm currently looking for a junior software development opportunity where I can contribute, learn from experienced engineers and continue growing professionally.
+## What I've been working on
 
-## Featured project
+### [UrasurWeb — Commercial Quotation System](https://github.com/SantiagoFort/UrasurWeb-Portfolio)
 
-### UrasurWeb — Commercial Management System
+A web application for a medical supplies company that previously prepared quotations mainly in Excel. I built the first functional version to manage customers, products, individual prices, quotations, VAT calculations and document exports in one place.
 
-A full-stack application developed for a real medical supplies business to streamline its quotation workflow.
+**C# / ASP.NET Core MVC / SQL Server / ADO.NET / Razor / Bootstrap / ClosedXML**
 
-- **Stack:** C#, ASP.NET Core MVC, .NET 11, SQL Server, ADO.NET, Razor, Bootstrap and ClosedXML.
-- **Implemented:** customer and product management, customer-specific pricing, quotation creation and editing, automatic VAT calculations, quotation history, Excel export, print/PDF and a dashboard.
-- **Architecture:** MVC, repository pattern, dependency injection, asynchronous data access, stored procedures and SQL transactions.
-- **Status:** First functional version for local testing; authentication, access control and production deployment are planned.
-- **Source:** Private business repository. A public technical case study and demo with synthetic data are the next portfolio steps.
+The project is currently in local testing. The commercial source code is private, but I've documented the architecture and features in the [public case study](https://github.com/SantiagoFort/UrasurWeb-Portfolio).
 
-## Selected public projects
+## Other projects
 
-| Project | Stack | Description |
+| Project | Technology | What it does |
 | --- | --- | --- |
-| [TaskMate](https://github.com/SantiagoFort/TaskMate) | React, JavaScript | Task management and local persistence |
-| [Urasur Corporate Website](https://github.com/SantiagoFort/Urasur-website) | WordPress, HTML, CSS, JS | Historical corporate website showcase |
-| [Restaurant Management](https://github.com/SantiagoFort/proyecto) | Java, Swing, MySQL | Academic desktop system |
-| [POS Simulator](https://github.com/SantiagoFort/SimuadorPagoPos) | Kotlin | Educational payment simulation |
+| [TaskMate](https://github.com/SantiagoFort/TaskMate) | React, JavaScript | Task manager with local storage |
+| [Urasur Website](https://github.com/SantiagoFort/Urasur-website) | WordPress, HTML, CSS | Archived corporate website with screenshots |
+| [Restaurant Management](https://github.com/SantiagoFort/proyecto) | Java, Swing, MySQL | Academic desktop application |
+| [POS Simulator](https://github.com/SantiagoFort/SimuadorPagoPos) | Kotlin | Simulates a card payment |
 | [Web Deployment](https://github.com/SantiagoFort/taller-despliegue) | AWS, Apache, HTML | ORT deployment workshop |
-| [Figma Interface Prototype](https://github.com/SantiagoFort/Proyecto-Figma) | Figma, React JSX | Design-to-code exercise |
 | [Python Automation](https://github.com/SantiagoFort/Bot-Trading-Python) | Python, APIs, asyncio | Experimental market-data automation |
+| [Figma Prototype](https://github.com/SantiagoFort/Proyecto-Figma) | Figma, React JSX | Interface design and frontend prototype |
 
-## Technical skills
+## Tools and technologies
 
 - **Backend:** C#, ASP.NET Core MVC, Python, Java, REST APIs
 - **Databases:** SQL Server, SQL, ADO.NET, relational modeling
-- **Frontend:** HTML, CSS, JavaScript, React, Razor, Bootstrap
+- **Frontend:** React, JavaScript, HTML, CSS, Razor, Bootstrap
 - **Tools:** Git, GitHub, VS Code, SSMS, WordPress
 
 ## Education
 
-- Programming Analyst — Universidad ORT Uruguay (in progress).
-- Technical High School Diploma in Information Technology — UTU.
+- Programming Analyst — Universidad ORT Uruguay (in progress)
+- Technical High School Diploma in Information Technology — UTU
 
-**Location:** Montevideo, Uruguay  
-**Languages:** Spanish (native), English (intermediate/upper-intermediate).
+Montevideo, Uruguay · Spanish (native) · English (upper-intermediate)
